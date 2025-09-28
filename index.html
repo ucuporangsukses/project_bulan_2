@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mr.Coffee - Katalog Kopi</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="brand">Mr.Coffee ☕</h1>
+    <nav>
+      <input id="search" placeholder="Cari kopi..." />
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="controls" class="controls">
+      <button id="refreshBtn" class="btn">Refresh</button>
+      <label>
+        <input type="checkbox" id="cacheToggle"/>
+        Gunakan cache (localStorage)
+      </label>
+    </section>
+
+    <section id="list" class="grid"></section>
+
+    <div id="message" class="message" aria-live="polite"></div>
+  </main>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
